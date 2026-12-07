@@ -28,13 +28,13 @@ In the directory of each version ([v0](v0) is the only available version for now
 
 ## 最近更新 Latest Update
 
-*2026 年 11 月 22 日*
+*2026 年 12 月 6 日*
 
-*v0_06 Transformer Block 及其基本算子*
+*v0_07 Attention 设计思想*
 
-*November 22, 2026*
+*December 6, 2026*
 
-*v0_06 Transformer Block and Its Basic Operators*
+*v0_07 The Design Philosophy of Attention*
 
 ## 文章目录 Articles
 
@@ -46,8 +46,9 @@ In the directory of each version ([v0](v0) is the only available version for now
 4. (Placeholder) 番外篇：静态 Embedding
 5. [向量点积、线性变换和矩阵乘法](docs/v0_05.zh_CN.md)
 6. [Transformer Block 及其基本算子](docs/v0_06.zh_CN.md)
-7. (即将推出) 深入理解 Attention
-8. (敬请期待) 详细拆解 FFN
+7. [Attention 设计思想](docs/v0_07.zh_CN.md)
+8. (即将推出) 深入理解 Transformer Attention 计算过程
+9. (敬请期待) 详细拆解 FFN
 
 *未完待续……*
 
@@ -59,8 +60,9 @@ In the directory of each version ([v0](v0) is the only available version for now
 4. (Placeholder) Bonus Chapter: Static Word Embeddings
 5. [Vector Dot Products, Linear Transformations, and Matrix Multiplication](docs/v0_05.md)
 6. [Transformer Block and Its Basic Operators](docs/v0_06.md)
-7. (Coming soon!) Understanding Attention in Depth
-8. (Stay tuned!) Breaking Down the FFN
+7. [The Design Philosophy of Attention](docs/v0_07.md)
+8. (Coming soon!) Understanding Computation of Transformer Attention in Depth
+9. (Stay tuned!) Breaking Down the FFN
 
 *To be continued...*
 
