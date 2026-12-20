@@ -28,13 +28,13 @@ In the directory of each version ([v0](v0) is the only available version for now
 
 ## 最近更新 Latest Update
 
-*2026 年 12 月 6 日*
+*2026 年 12 月 19 日*
 
-*v0_07 Attention 设计思想*
+*v0_08 深入理解 Transformer Attention 计算过程*
 
-*December 6, 2026*
+*December 19, 2026*
 
-*v0_07 The Design Philosophy of Attention*
+*v0_08 Understanding Transformer Attention Computation in Depth*
 
 ## 文章目录 Articles
 
@@ -47,8 +47,8 @@ In the directory of each version ([v0](v0) is the only available version for now
 5. [向量点积、线性变换和矩阵乘法](docs/v0_05.zh_CN.md)
 6. [Transformer Block 及其基本算子](docs/v0_06.zh_CN.md)
 7. [Attention 设计思想](docs/v0_07.zh_CN.md)
-8. (即将推出) 深入理解 Transformer Attention 计算过程
-9. (敬请期待) 详细拆解 FFN
+8. [深入理解 Transformer Attention 计算过程](docs/v0_08.zh_CN.md)
+9. (即将推出) 详细拆解 FFN
 
 *未完待续……*
 
@@ -61,8 +61,8 @@ In the directory of each version ([v0](v0) is the only available version for now
 5. [Vector Dot Products, Linear Transformations, and Matrix Multiplication](docs/v0_05.md)
 6. [Transformer Block and Its Basic Operators](docs/v0_06.md)
 7. [The Design Philosophy of Attention](docs/v0_07.md)
-8. (Coming soon!) Understanding Computation of Transformer Attention in Depth
-9. (Stay tuned!) Breaking Down the FFN
+8. [Understanding Transformer Attention Computation in Depth](docs/v0_08.md)
+9. (Coming soon!) Breaking Down the FFN
 
 *To be continued...*
 
@@ -148,9 +148,9 @@ As we study the principles and build our own implementations, we're bound to enc
 
 ### 关于更新 About Updates
 
-我深知，这是一个很大的挑战，也许需要用数年的时间才能完成。在这过程当中，我也需要不断学习，甚至有时候可能要“现炒现卖”。因此，内容中难免出现疏漏和错误，欢迎大家多多批评指正。而且，鄙人也是上班一族，要以工作养家糊口为先，所以更新可能会比较慢。我会尽量保证每周更新一篇，希望大家理解。最新更新的篇目和已有的篇目我会以目录的形式整理在本篇 README 开头处，方便大家查看。非常感谢大家的支持。
+我深知，这是一个很大的挑战，也许需要用数年的时间才能完成。在这过程当中，我也需要不断学习，甚至有时候可能要“现炒现卖”。因此，内容中难免出现疏漏和错误，欢迎大家多多批评指正。而且，鄙人也是上班一族，要以工作养家糊口为先，所以更新可能会比较慢。我会尽量保证每周更新一篇（75% 概率），希望大家理解。最新更新的篇目和已有的篇目我会以目录的形式整理在本篇 README 开头处，方便大家查看。非常感谢大家的支持。
 
-I know this is a substantial challenge, and it may take years to complete. Along the way, I'll have plenty more to learn myself, and sometimes I'll probably be learning something just before writing about it. Mistakes and omissions are therefore inevitable, and I sincerely welcome corrections and feedback. I also have a day job, and earning a living and supporting my family have to come first, so updates may be slow. I'll do my best to publish one article a week, and I hope you'll understand if I can't always keep that pace. I'll keep the latest update and the list of published articles near the top of this README so they're easy to find. Thank you very much for your support.
+I know this is a substantial challenge, and it may take years to complete. Along the way, I'll have plenty more to learn myself, and sometimes I'll probably be learning something just before writing about it. Mistakes and omissions are therefore inevitable, and I sincerely welcome corrections and feedback. I also have a day job, and earning a living and supporting my family have to come first, so updates may be slow. I'll do my best to publish one article a week (with 75% probability), and I hope you'll understand if I can't always keep that pace. I'll keep the latest update and the list of published articles near the top of this README so they're easy to find. Thank you very much for your support.
 
 ## 许可证 License
 
